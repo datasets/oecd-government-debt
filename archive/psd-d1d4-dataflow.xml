@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v10.11.8.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF4036</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-11-29T10:05:19.2865721+01:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Dataflows>
+      <structure:Dataflow id="DSD_PSD_D1D4@DF_PSD_D1D4" agencyID="OECD.SDD.NAD" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE,COMBINED_UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MULT=0,OBS_STATUS=A,CONF_STATUS=F,SECTOR=S1</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD_START=2015,MEASURE=FD3,UNIT_MEASURE=LES1_BF90,SECTOR=S13,UNIT_MEASURE=PT_B1GQ</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE:OECD.SDD.NAD:HCL_MEASURE_FIN_DASH(1.0).H,SECTOR:OECD.SDD.NAD:HCL_SECTOR_D1D4(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>1.0001</common:AnnotationTitle>
+            <common:AnnotationType>SEARCH_WEIGHT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>categoryscheme/OECD/OECDCS1/latest/ECO.ECO_NAD.ECO_NAD_GFD.ECO_NAD_GFD_PSD?references=dataflow</common:AnnotationTitle>
+            <common:AnnotationType>RELATED_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Government debt by instrument coverage</common:Name>
+        <common:Name xml:lang="fr">La dette du gouvernement selon la couverture instrumentale</common:Name>
+        <common:Description xml:lang="en">The magnitude of government debt and debt-to-GDP ratios varies depending on which measure of debt is used. To promote international comparability, the IMF, the OECD and the World Bank have agreed on a set of standard debt measures, which are defined in the Public Sector Debt Statistics Guide for Compilers and Users and the Government Finance Statistics Manual 2014. Government gross debt is shown in four categories: D1 to D4. D1 is the narrowest measure, comprising only two financial instruments: debt securities and loans. D4 (‘total gross debt’) is the broadest measure and includes debt securities, loans, Special Drawing Rights, currency and deposits, other accounts payable and insurance, pensions and standardised guarantees. 
+&lt;br&gt;
+&lt;br&gt;
+The D1 to D3 measures are comparable between OECD countries. D4 is the preferred measure of debt in the international accounting standards (System of National Accounts or SNA) but cross-country comparability is more difficult for D4 because countries have different approaches to recording unfunded pension liabilities for government employees.
+&lt;br&gt;
+&lt;br&gt;
+For more information, please see the document:
+&lt;br&gt;
+ &lt;a href="https://webfs-sdd.oecd.org/files/.Stat/NASEC20/FABS_Measuring_Government_Debt_D1-D4.pdf"&gt;Measuring Government Debt: D1-D4&lt;/a&gt;</common:Description>
+        <common:Description xml:lang="fr">L'ampleur de la dette publique et des ratios dette/PIB varie en fonction de la mesure de la dette utilisée. Afin de promouvoir la comparabilité internationale, le FMI, l'OCDE et la Banque mondiale ont convenu d'un ensemble de mesures standard de la dette, qui sont définies dans le Guide pour les statisticiens et les utilisateurs sur les statistiques de la dette du secteur public et dans le Manuel de statistiques de finances publiques 2014. La dette brute des administrations publiques est répartie en quatre catégories : D1 à D4. D1 est la mesure la plus restreinte, comprenant seulement deux instruments financiers : les titres de créance et les prêts. D4 ("dette brute totale") est la mesure la plus large et comprend les titres de créance, les prêts, les droits de tirage spéciaux, le numéraire et les dépôts, les autres comptes à payer et les assurances, pensions et garanties standardisées. 
+&lt;br&gt;
+&lt;br&gt;
+Les mesures D1 à D3 sont comparables entre les pays de l'OCDE. D4 est la mesure privilégiée de la dette dans les normes comptables internationales (Système de comptabilité nationale ou SCN), mais la comparabilité entre pays est amoindrie pour D4 car les pays ont des approches différentes de l'enregistrement des engagements de retraite non financés pour les fonctionnaires.
+&lt;br&gt;
+&lt;br&gt;
+Pour plus d'informations, veuillez consulter le document :
+&lt;br&gt;
+ &lt;a href="https://webfs-sdd.oecd.org/files/.Stat/NASEC20/FABS_Measuring_Government_Debt_D1-D4.pdf"&gt;Measuring Government Debt: D1-D4&lt;/a&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_PSD_D1D4" version="1.0" agencyID="OECD.SDD.NAD" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+    </structure:Dataflows>
+  </message:Structures>
+</message:Structure>

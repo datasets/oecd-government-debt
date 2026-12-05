@@ -1,6 +1,6 @@
 General government debt and the general government deficit or surplus (net lending or net borrowing) as a percentage of GDP, by country and year, from OECD National Accounts at a Glance. Debt covers 37 of the 38 OECD member countries, 1995-2025 (start years vary); net lending covers 42 countries (37 OECD members, excluding Türkiye, plus Brazil, China, Indonesia, Russia and South Africa), from 1970 for some. One tidy table, values as OECD publishes them. Source: OECD. Package licence: CC BY 4.0; see Source and licence.
 
-This is a snapshot of OECD's figures as retrieved on 29 November 2026; updated quarterly (see Upkeep).
+This is a snapshot of OECD's figures as retrieved on 5 December 2026; updated quarterly (see Upkeep).
 
 ## What stands out
 
@@ -29,7 +29,7 @@ Values are copied unchanged from OECD, which displays them to two decimals.
 - **SNA definitions, not Maastricht or national headline figures.** These are national accounts (SNA) balance-sheet figures. They differ from the euro area's Maastricht debt (a narrower set of instruments, at face value) and from national headline measures such as the UK's public sector net debt: for example, SNA balance sheets value debt securities at market prices. Use one measure consistently when comparing.
 - **Countries.** Debt: 37 OECD members; there is no debt figure for Costa Rica in this table. Start years vary (1995 for most; Japan from 2005, Korea 2008, New Zealand 2009, Türkiye 2010, Colombia 2015), so the number of countries changes over time (26 in 1995, 33 in 2007, 37 in 2015-2024, 34 in 2025). OECD's euro area and EU aggregates are left out so that every row is a country.
 - **Adjusted debt above gross debt, United Kingdom.** In 1999, 2016, 2019 and 2021 OECD's published UK adjusted debt (D3) is above its gross debt (D4), by 0.5, 1.6, 0.04 and 2.1 points of GDP, which should not happen if D4 includes everything in D3. The values are kept as published; treat the UK D3/D4 gap with care in those years.
-- **Revisions and status.** OECD may revise these figures. In this snapshot, net lending has 40 estimated observations (`E`) and two breaks in series (`B`); all debt observations carry normal status (`A`), which does not guarantee that they are final. The snapshot holds OECD's figures as retrieved on 29 November 2026.
+- **Revisions and status.** OECD may revise these figures. In this snapshot, net lending has 40 estimated observations (`E`) and two breaks in series (`B`); all debt observations carry normal status (`A`), which does not guarantee that they are final. The snapshot holds OECD's figures as retrieved on 5 December 2026.
 - **No arithmetic.** The counts in "What stands out" are computed for this README from the CSV (the command is in the repository's fact-check file); nothing in the CSV is derived by us.
 
 ## Source and licence

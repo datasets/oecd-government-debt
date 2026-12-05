@@ -2,9 +2,9 @@
 <!--NSI Web Service v10.11.8.0-->
 <message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
   <message:Header>
-    <message:ID>IDREF4019</message:ID>
+    <message:ID>IDREF11114</message:ID>
     <message:Test>false</message:Test>
-    <message:Prepared>2026-11-29T10:03:43.306064+01:00</message:Prepared>
+    <message:Prepared>2026-12-05T16:01:31.608472+01:00</message:Prepared>
     <message:Sender id="Unknown" />
     <message:Receiver id="Unknown" />
   </message:Header>
@@ -64445,14 +64445,14 @@ F52=F52A+F52B</common:Description>
       </structure:DataStructure>
     </structure:DataStructures>
     <structure:Constraints>
-      <structure:ContentConstraint id="CR_A_DSD_NAAG_VI@DF_NAAG_VI" agencyID="OECD.SDD.NAD" version="1.0" validFrom="2026-11-27T21:21:15Z" isExternalReference="false" isFinal="false" type="Actual">
+      <structure:ContentConstraint id="CR_A_DSD_NAAG_VI@DF_NAAG_VI" agencyID="OECD.SDD.NAD" version="1.0" validFrom="2026-12-04T21:22:43Z" isExternalReference="false" isFinal="false" type="Actual">
         <common:Annotations>
           <common:Annotation>
             <common:AnnotationTitle>A</common:AnnotationTitle>
             <common:AnnotationType>ReleaseVersion</common:AnnotationType>
           </common:Annotation>
           <common:Annotation id="obs_count">
-            <common:AnnotationTitle>44226</common:AnnotationTitle>
+            <common:AnnotationTitle>44061</common:AnnotationTitle>
             <common:AnnotationType>sdmx_metrics</common:AnnotationType>
           </common:Annotation>
         </common:Annotations>
@@ -64467,9 +64467,9 @@ F52=F52A+F52B</common:Description>
             <common:Value>A</common:Value>
           </common:KeyValue>
           <common:KeyValue id="REF_AREA">
+            <common:Value>CHN</common:Value>
             <common:Value>ISR</common:Value>
             <common:Value>ESP</common:Value>
-            <common:Value>CHN</common:Value>
             <common:Value>ITA</common:Value>
             <common:Value>TUR</common:Value>
             <common:Value>USA</common:Value>
@@ -64520,8 +64520,8 @@ F52=F52A+F52B</common:Description>
             <common:Value>ODAS13_D2</common:Value>
             <common:Value>OTRS13</common:Value>
             <common:Value>D1S13</common:Value>
-            <common:Value>LES13_FD4</common:Value>
             <common:Value>LES13_FD3</common:Value>
+            <common:Value>LES13_FD4</common:Value>
             <common:Value>P51GS13</common:Value>
             <common:Value>B8NS13</common:Value>
             <common:Value>P2S13</common:Value>
@@ -64532,8 +64532,8 @@ F52=F52A+F52B</common:Description>
             <common:Value>ODAS13_D5</common:Value>
             <common:Value>OTES13</common:Value>
             <common:Value>D61S13</common:Value>
-            <common:Value>D62P_D632S13</common:Value>
             <common:Value>OTEKS13</common:Value>
+            <common:Value>D62P_D632S13</common:Value>
             <common:Value>LES13_BF90</common:Value>
             <common:Value>P31PS13</common:Value>
             <common:Value>ODAS13_D2_D5_D91_D611_D613</common:Value>
@@ -64548,11 +64548,11 @@ F52=F52A+F52B</common:Description>
             <common:Value>GF09</common:Value>
             <common:Value>GF08</common:Value>
             <common:Value>GF02</common:Value>
-            <common:Value>GF06</common:Value>
             <common:Value>GF07</common:Value>
+            <common:Value>GF06</common:Value>
             <common:Value>_Z</common:Value>
-            <common:Value>GF04</common:Value>
             <common:Value>GF05</common:Value>
+            <common:Value>GF04</common:Value>
           </common:KeyValue>
           <common:KeyValue id="UNIT_MEASURE">
             <common:Value>PT_B1GQ</common:Value>

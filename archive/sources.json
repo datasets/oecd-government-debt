@@ -1,27 +1,27 @@
 {
-  "retrieved": "2026-11-29",
+  "retrieved": "2026-12-05",
   "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
   "files": [
     {
       "name": "naag6.csv",
       "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAAG_VI@DF_NAAG_VI,1.0/A..LES13_FD4+LES13_FD3+B9S13..PT_B1GQ.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
-      "bytes": 2228106,
-      "sha256": "156c16a447c3f413292c3c9ad3d1ba167a0998fac24999d9a7d3e24c13546f1b",
+      "bytes": 2228108,
+      "sha256": "6b398ceab85877c1a0e594440bcc62041e8d10d9283111e8feedcde228e414ae",
       "dataflow": "OECD.SDD.NAD:DSD_NAAG_VI@DF_NAAG_VI(1.0)",
       "rows": 3456
     },
     {
       "name": "naag6-structure.xml",
       "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NAAG_VI@DF_NAAG_VI/1.0?references=all",
-      "bytes": 3463474,
-      "sha256": "8fc54c1a0ddfff76d90416eefac75bb66ca8c36059186239eedd87d4338bb24e",
+      "bytes": 3463475,
+      "sha256": "a6ee9da59fc9749d3ba550bc16f94b3afadc8fb4d35090544550a250177ff8e9",
       "dataflow": "OECD.SDD.NAD:DSD_NAAG_VI@DF_NAAG_VI(1.0)"
     },
     {
       "name": "psd-d1d4-dataflow.xml",
       "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_PSD_D1D4@DF_PSD_D1D4/latest",
-      "bytes": 7094,
-      "sha256": "5b0935b4aa901148a2a6f9005f51a5e0ba7c8d5bca18b4047e35d946b35970cf",
+      "bytes": 7095,
+      "sha256": "b65c99dff294546dfbc074b8417d2beabc84b5a99bd43e3c2ec6e47e5176ae46",
       "dataflow": "OECD.SDD.NAD:DSD_PSD_D1D4@DF_PSD_D1D4"
     }
   ]

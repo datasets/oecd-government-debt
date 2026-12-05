@@ -1,6 +1,6 @@
 General government debt and the general government deficit or surplus (net lending or net borrowing) as a percentage of GDP, by country and year, from OECD National Accounts at a Glance. Debt covers 37 of the 38 OECD member countries, 1995-2025 (start years vary); net lending covers 42 countries (37 OECD members, excluding Türkiye, plus Brazil, China, Indonesia, Russia and South Africa), from 1970 for some. One tidy table, values as OECD publishes them. Source: OECD. Package licence: CC BY 4.0; see Source and licence.
 
-This is a frozen snapshot of OECD's figures as retrieved on 29 November 2026. OECD's API has returned server errors to GitHub's automated runners before, so there is no scheduled refresh; `scripts/fetch.mjs` and `scripts/build.mjs` rebuild it by hand from the current OECD data.
+This is a snapshot of OECD's figures as retrieved on 29 November 2026; the data refreshes on a schedule (see Upkeep).
 
 ## What stands out
 
@@ -39,3 +39,7 @@ Source: OECD, National Accounts at a Glance, Chapter 6: General Government, retr
 World Bank World Development Indicators were considered (`GC.DOD.TOTL.GD.ZS` and `GC.NLD.TOTL.GD.ZS`) and excluded under the publisher's policy against redistributing IMF-sourced series. Their archived metadata identifies IMF Government Finance Statistics as the source and labels both series CC BY-4.0. See `archive/PROVENANCE.md`.
 
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0) is our licensing choice for this package, not a quotation of an explicit licence designation for this table. Our assessment is that OECD's data terms permit redistribution and adaptation with attribution: https://www.oecd.org/en/about/terms-conditions.html. Please cite: OECD (2026), National Accounts at a Glance: General Government, https://sdmx.oecd.org/public/rest/ (accessed 2026-11-29). This dataset is a reformatting of OECD's table and is not an official OECD product.
+
+## Upkeep
+
+Living: a GitHub Actions workflow (`.github/workflows/update.yml`) re-fetches the source every quarter (13th to 18th of January, April, July and October) and rebuilds `data/`. Source endpoint: dataflow `OECD.SDD.NAD:DSD_NAAG_VI@DF_NAAG_VI` (NAAG chapter 6, general government) on the OECD Data Explorer SDMX API (`https://sdmx.oecd.org/public/rest/`, no key). The fetch uses curl, waits 15 seconds between requests and retries when OECD answers 429 or 500. If the data changed, the workflow pushes a `refresh/<date>` branch and opens an issue rather than committing to main, because this README and the view descriptions quote dated figures: update them, fact-check any changed headline number, then merge. The build stops if the structure or the numbers stop making sense. To refresh by hand, run `node scripts/fetch.mjs` and `node scripts/build.mjs`.

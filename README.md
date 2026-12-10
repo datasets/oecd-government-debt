@@ -1,3 +1,7 @@
+General government debt and net lending or borrowing as a share of GDP, by country and year, from OECD National Accounts. Includes gross and adjusted debt with different pension treatment. SNA definitions, not Maastricht debt; coverage varies. Updated quarterly.
+
+## Coverage and sources
+
 General government debt and the general government deficit or surplus (net lending or net borrowing) as a percentage of GDP, by country and year, from OECD National Accounts at a Glance. Debt covers 37 of the 38 OECD member countries, 1995-2025 (start years vary); net lending covers 42 countries (37 OECD members, excluding Türkiye, plus Brazil, China, Indonesia, Russia and South Africa), from 1970 for some. One tidy table, values as OECD publishes them. Source: OECD. Package licence: CC BY 4.0; see Source and licence.
 
 This is a snapshot of OECD's figures as retrieved on 5 December 2026; updated quarterly (see Upkeep).

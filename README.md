@@ -1,4 +1,4 @@
-Japan's government owes more than twice what its economy produces in a year, about 220% of GDP in 2024, against about 125% for the US and 60% for Germany. Government debt and borrowing as a share of GDP for 43 countries, mostly OECD members, from the OECD.
+Japan's government owes more than twice what its economy produces in a year, about 220% of GDP in 2024, against about 120% for the US and 60% for Germany. Government debt and borrowing as a share of GDP for 43 countries, mostly OECD members, from the OECD.
 
 ## Coverage and sources
 

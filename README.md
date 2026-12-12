@@ -1,4 +1,4 @@
-General government debt and net lending or borrowing as a share of GDP, by country and year, from OECD National Accounts. Includes gross and adjusted debt with different pension treatment. SNA definitions, not Maastricht debt; coverage varies. Updated quarterly.
+Japan's government owes more than twice what its economy produces in a year, about 220% of GDP in 2024, against about 125% for the US and 60% for Germany. Government debt and borrowing as a share of GDP for 43 countries, mostly OECD members, from the OECD.
 
 ## Coverage and sources
 

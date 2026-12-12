@@ -1,7 +1,7 @@
 {
   "name": "oecd-government-debt",
-  "title": "OECD General Government Debt and Deficits",
-  "description": "General government debt and net lending or borrowing as a share of GDP, by country and year, from OECD National Accounts. Includes gross and adjusted debt with different pension treatment. SNA definitions, not Maastricht debt; coverage varies. Updated quarterly.",
+  "title": "Government Debt and Deficits by Country (OECD)",
+  "description": "Japan's government owes more than twice what its economy produces in a year, about 220% of GDP in 2024, against about 125% for the US and 60% for Germany. Government debt and borrowing as a share of GDP for 43 countries, mostly OECD members, from the OECD.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -92,7 +92,7 @@
   "views": [
     {
       "name": "g7-adjusted-debt",
-      "title": "General government adjusted debt (D3), G7 countries, 1995-2025 (% of GDP)",
+      "title": "Japan's government debt is twice the size of its economy, the highest in the G7",
       "resources": [
         "general-government"
       ],
@@ -144,16 +144,23 @@
               "x": {
                 "field": "year",
                 "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1995,
+                    2025
+                  ]
+                },
                 "axis": {
                   "title": null,
-                  "format": "d"
+                  "format": "d",
+                  "tickCount": 7
                 }
               },
               "y": {
                 "field": "adjusted_debt_pct_gdp",
                 "type": "quantitative",
                 "axis": {
-                  "title": "Adjusted debt, % of GDP"
+                  "title": "Government debt (% of GDP)"
                 }
               },
               "color": {
@@ -164,30 +171,33 @@
               "tooltip": [
                 {
                   "field": "country",
-                  "type": "nominal"
+                  "type": "nominal",
+                  "title": "Country"
                 },
                 {
                   "field": "year",
                   "type": "quantitative",
-                  "format": "d"
+                  "format": "d",
+                  "title": "Year"
                 },
                 {
                   "field": "adjusted_debt_pct_gdp",
                   "type": "quantitative",
-                  "format": ".1f",
-                  "title": "adjusted debt (D3), % GDP"
+                  "format": ".0f",
+                  "title": "Debt (% of GDP)"
                 },
                 {
                   "field": "gross_debt_pct_gdp",
                   "type": "quantitative",
-                  "format": ".1f",
-                  "title": "gross debt (D4), % GDP"
+                  "format": ".0f",
+                  "title": "Gross debt incl. pensions (% of GDP)"
                 }
               ]
             }
           }
         ]
-      }
+      },
+      "description": "Government debt as a share of GDP in the G7 countries, each year since 1995 (OECD adjusted debt, which leaves out unfunded pension liabilities)."
     }
   ]
 }
